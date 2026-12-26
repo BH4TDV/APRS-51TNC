@@ -13,6 +13,7 @@ APRS网络版51TNC_20170709固件
   气象信标自动关闭自定义信息
   如果不含有PM2.5数据，则允许插入自定义信息
 ```
+* [全部资料开源](https://github.com/BH4TDV/APRS-51TNC/raw/master/opensource/)
 * [APRS_51TNC固件20171227](https://github.com/BH4TDV/APRS-51TNC/raw/master/firmware/APRS_51TNC_20171227.exe)
 * [windows客户端20171227](https://github.com/BH4TDV/APRS-51TNC/raw/master/windows-client/51TNC_PC_client_20171227.rar)
 * [windows控件](https://github.com/BH4TDV/APRS-51TNC/raw/master/windows-client/OCX.zip)
@@ -27,6 +28,7 @@ APRS网络版51TNC_20170709固件
 
 ## APRS-51TNC Documents and Software
 
+* [All opensource](https://github.com/BH4TDV/APRS-51TNC/raw/master/opensource/)
 * [APRS_51TNC firmware 20171227](https://github.com/BH4TDV/APRS-51TNC/raw/master/firmware/APRS_51TNC_20171227.exe)
 * [windows client 20171227](https://github.com/BH4TDV/APRS-51TNC/raw/master/windows-client/51TNC_PC_client_20171227.rar)
 * [windows OCX](https://github.com/BH4TDV/APRS-51TNC/raw/master/windows-client/OCX.zip)
